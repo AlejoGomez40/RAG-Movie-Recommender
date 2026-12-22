@@ -1,0 +1,30 @@
+# Core Agentic & LLM Frameworks
+langchain>=1.4.0
+langgraph>=1.2.0
+
+# LLM Integration (LLMDuckt / OpenAI compatible)
+langchain-openai>=1.7.0
+
+# Local Embeddings (RAG)
+langchain-huggingface
+sentence-transformers
+
+# Guardrails (prompt-injection classifier via transformers; abuse detection)
+transformers
+detoxify
+torch
+
+# Vector Database & Data Management
+langchain-chroma>=1.1.0
+chromadb>=1.5.0
+pydantic>=2.14.0
+pandas
+
+# Configuration & Environment
+python-dotenv>=1.2.0
+
+# User Interface
+streamlit>=1.50.0
+
+# Testing
+pytest>=9.0.0

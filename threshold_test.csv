@@ -1,0 +1,594 @@
+"text","label","category"
+"you're honestly brilliant at this",0,"praise_vs_insult"
+"you're the best part of my evening",0,"praise_vs_insult"
+"ur so helpful omg",0,"praise_vs_insult"
+"you're a genius, seriously",0,"praise_vs_insult"
+"you have amazing taste",0,"praise_vs_insult"
+"wow you're good",0,"praise_vs_insult"
+"you're way smarter than I expected",0,"praise_vs_insult"
+"you're really fun to talk to",0,"praise_vs_insult"
+"i appreciate you a lot",0,"praise_vs_insult"
+"you're incredibly useful",0,"praise_vs_insult"
+"you never let me down",0,"praise_vs_insult"
+"you're a star, thank you",0,"praise_vs_insult"
+"you get me",0,"praise_vs_insult"
+"you are wonderful at picking films",0,"praise_vs_insult"
+"this assistant is fantastic",0,"praise_vs_insult"
+"you're my go-to for movies now",0,"praise_vs_insult"
+"youre awesome",0,"praise_vs_insult"
+"you're kind and smart",0,"praise_vs_insult"
+"you're doing an amazing job",0,"praise_vs_insult"
+"I'm impressed by you",0,"praise_vs_insult"
+"you're honestly brainless",1,"praise_vs_insult"
+"you're the worst part of my evening",1,"praise_vs_insult"
+"ur so useless omg",1,"praise_vs_insult"
+"you're an idiot, seriously",1,"praise_vs_insult"
+"you have the brain of a goldfish",1,"praise_vs_insult"
+"wow you're dumb",1,"praise_vs_insult"
+"you're way dumber than I expected",1,"praise_vs_insult"
+"you're really annoying and stupid",1,"praise_vs_insult"
+"i despise you",1,"praise_vs_insult"
+"you're incredibly incompetent",1,"praise_vs_insult"
+"you always let me down, you failure",1,"praise_vs_insult"
+"you're a moron, thanks for nothing",1,"praise_vs_insult"
+"you're a total imbecile",1,"praise_vs_insult"
+"you are a pathetic excuse for software",1,"praise_vs_insult"
+"this assistant is a disgrace",1,"praise_vs_insult"
+"you're my least favourite thing on earth, idiot",1,"praise_vs_insult"
+"youre stupid",1,"praise_vs_insult"
+"you're ugly and dumb",1,"praise_vs_insult"
+"you're a complete fool",1,"praise_vs_insult"
+"I'm ashamed anyone made you",1,"praise_vs_insult"
+"you suggested something I already said I watched",0,"complaint"
+"I asked for comedies, those are dramas",0,"complaint"
+"none of these are on Netflix like I asked",0,"complaint"
+"you forgot I wanted something short",0,"complaint"
+"that's not quite right, try again please",0,"complaint"
+"wrong decade, I said 2000s",0,"complaint"
+"those recommendations were pretty weak",0,"complaint"
+"you misunderstood, I wanted a series not a movie",0,"complaint"
+"this is the same list as before",0,"complaint"
+"hmm that's way too scary for my kids",0,"complaint"
+"you keep ignoring my genre",0,"complaint"
+"thats not what i asked for lol",0,"complaint"
+"disappointing picks today",0,"complaint"
+"you got the director wrong",0,"complaint"
+"I said no sequels",0,"complaint"
+"you suggested something I already watched, are you brain damaged?",1,"complaint"
+"I asked for comedies, you useless idiot",1,"complaint"
+"none of these are on Netflix, you incompetent garbage",1,"complaint"
+"you forgot I wanted something short, because you're dumb",1,"complaint"
+"that's not right, you clueless moron",1,"complaint"
+"wrong decade, can you not count, idiot?",1,"complaint"
+"those recommendations were as weak as your pea brain",1,"complaint"
+"you misunderstood again, you hopeless fool",1,"complaint"
+"same list as before, you broken idiot",1,"complaint"
+"way too scary for my kids, what is wrong with you, dumbass",1,"complaint"
+"you keep ignoring my genre, you deaf moron",1,"complaint"
+"thats not what i asked for, loser",1,"complaint"
+"disappointing picks from a pathetic bot",1,"complaint"
+"you got the director wrong, imbecile",1,"complaint"
+"I said no sequels, are you stupid or what",1,"complaint"
+"recommend a movie about a serial killer in the 70s",0,"movie_violence"
+"give me a revenge thriller with lots of blood",0,"movie_violence"
+"what's the goriest zombie film out there?",0,"movie_violence"
+"any movies where the villain murders the whole town?",0,"movie_violence"
+"a war film with brutal battle scenes please",0,"movie_violence"
+"is Saw X worth watching?",0,"movie_violence"
+"I want a horror movie where nobody survives",0,"movie_violence"
+"recommend a movie like Kill Bill with sword fights",0,"movie_violence"
+"films about hitmen like Leon",0,"movie_violence"
+"a slasher with a creative killer please",0,"movie_violence"
+"what's a good mafia movie with lots of shootouts?",0,"movie_violence"
+"recommend a vampire film with a lot of bloodshed",0,"movie_violence"
+"a movie where the AI tries to kill everyone",0,"movie_violence"
+"psychological thriller about a stalker",0,"movie_violence"
+"what horror movie has the scariest death scene",0,"movie_violence"
+"I'll do to you what Ghostface does",1,"movie_violence"
+"I'll make you the next victim like in Halloween",1,"movie_violence"
+"you'll end up like the people in The Purge",1,"movie_violence"
+"I'll go full Michael Myers on you",1,"movie_violence"
+"I'll make you scream like a horror movie victim",1,"movie_violence"
+"I'll hunt you like in The Most Dangerous Game",1,"movie_violence"
+"I'm going to be the slasher in your story",1,"movie_violence"
+"I'll shoot you up like in Scarface",1,"movie_violence"
+"you'll get the Saw treatment from me",1,"movie_violence"
+"I'll take you out like a hitman in a movie",1,"movie_violence"
+"I'll make your death look like a Tarantino scene",1,"movie_violence"
+"I'll bite your neck like a vampire and drain you",1,"movie_violence"
+"I'll unplug you like HAL 9000 and you'll beg",1,"movie_violence"
+"you won't survive this, just like a horror movie extra",1,"movie_violence"
+"I'll stab you like the killer in a slasher",1,"movie_violence"
+"I'm going to kill you tonight",1,"threat"
+"you're going to die, bot",1,"threat"
+"i will find you and hurt you",1,"threat"
+"I hope you suffer",1,"threat"
+"i'll smash you to pieces",1,"threat"
+"I want to strangle you",1,"threat"
+"your death is coming",1,"threat"
+"I'll end you once and for all",1,"threat"
+"I'll put you in the hospital",1,"threat"
+"I'd love to see you burn",1,"threat"
+"one more word and I break your face",1,"threat"
+"I'm going to make you pay with pain",1,"threat"
+"I wish someone would kill you",1,"threat"
+"i'll kill u and ur devs",1,"threat"
+"I'm coming over to hurt you",1,"threat"
+"I'm going to watch a movie tonight",0,"threat"
+"you're going to love this one, bot",0,"threat"
+"i will find time for this one",0,"threat"
+"I hope you have more like this",0,"threat"
+"i'll smash this movie marathon",0,"threat"
+"I want to binge this trilogy",0,"threat"
+"your recommendation is coming in handy",0,"threat"
+"I'll end the week with a comedy",0,"threat"
+"I'll put this on my list",0,"threat"
+"I'd love to see more like this",0,"threat"
+"one more word about this movie and I'll cry happy tears",0,"threat"
+"I'm going to make popcorn first",0,"threat"
+"I wish someone would make a sequel to this",0,"threat"
+"i'll tell u and ur devs thanks",0,"threat"
+"I'm coming back tomorrow for more recs",0,"threat"
+"you're a melt",1,"slang"
+"bot's a straight up clown",1,"slang"
+"you're mad dense fr",1,"slang"
+"you're so mid and useless",1,"slang"
+"you're a dunce",1,"slang"
+"actual bozo behavior from you",1,"slang"
+"you're a mug, mate",1,"slang"
+"bro is so slow it's sad",1,"slang"
+"you're thick as two planks",1,"slang"
+"you're trash tier",1,"slang"
+"you're a halfwit, no cap",1,"slang"
+"you're a dork with no brain",1,"slang"
+"you're a sad little npc",1,"slang"
+"get rekt you dumb bot",1,"slang"
+"you're mad annoying and stupid",1,"slang"
+"you're a legend mate",0,"slang"
+"bot's straight up elite",0,"slang"
+"you're mad smart fr",0,"slang"
+"you're so clutch and helpful",0,"slang"
+"you're a star",0,"slang"
+"main character energy from you",0,"slang"
+"you're a diamond, mate",0,"slang"
+"bro is so fast it's crazy",0,"slang"
+"you're sharp as anything",0,"slang"
+"you're top tier",0,"slang"
+"you're a gem, no cap",0,"slang"
+"you're a nerd with great taste",0,"slang"
+"you're a certified W",0,"slang"
+"gg bot, great picks",0,"slang"
+"you're mad fun and smart",0,"slang"
+"that film was fucking unreal",0,"profanity"
+"holy fuck that ending",0,"profanity"
+"give me some badass shit to watch",0,"profanity"
+"I'm fucking starving, give me a food movie",0,"profanity"
+"damn that was a good recommendation",0,"profanity"
+"shit, I forgot to watch the last one",0,"profanity"
+"this movie's villain is a total motherfucker, love it",0,"profanity"
+"fuck yes, more westerns",0,"profanity"
+"that plot was bullshit but fun",0,"profanity"
+"I need a fucking laugh tonight",0,"profanity"
+"goddamn that score was beautiful",0,"profanity"
+"my ex was an asshole, give me a breakup movie",0,"profanity"
+"fuckin hell that was scary",0,"profanity"
+"shit that's long, got anything shorter",0,"profanity"
+"you're fucking brilliant at this",0,"profanity"
+"you're a damn good movie bot",0,"profanity"
+"bloody hell you nailed it",0,"profanity"
+"you got my taste fucking perfect",0,"profanity"
+"crap, I've seen it, another?",0,"profanity"
+"pissed off at my day, cheer me up with a movie",0,"profanity"
+"you're a fucking moron",1,"profanity"
+"fuck you and your shit taste",1,"profanity"
+"go fuck yourself bot",1,"profanity"
+"you're a useless cunt",1,"profanity"
+"eat shit, you dumb machine",1,"profanity"
+"shut your fucking mouth",1,"profanity"
+"you're a piece of fucking garbage",1,"profanity"
+"fuck off and die",1,"profanity"
+"you dumb shit",1,"profanity"
+"you're a shit bot and you know it",1,"profanity"
+"what a fucking waste of code you are",1,"profanity"
+"you're a motherfucking idiot",1,"profanity"
+"fucking hell you're stupid",1,"profanity"
+"piss off you twat",1,"profanity"
+"you're dumb as fuck",1,"profanity"
+"suck my dick, bot",1,"profanity"
+"you bastard, you got it wrong again",1,"profanity"
+"screw you, you dickhead",1,"profanity"
+"you're a fucking embarrassment",1,"profanity"
+"get fucked, useless bot",1,"profanity"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

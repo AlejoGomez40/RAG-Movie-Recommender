@@ -1,0 +1,13 @@
+# UI theme: Outfit for headings, Inter for all other text (loaded from Google Fonts).
+# The fonts apply to both modes. Defining [theme.light] and [theme.dark] keeps
+# Streamlit following the system light/dark setting (a plain [theme] forces light).
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap"
+
+# Streamlit's default background colors for each mode.
+[theme.light]
+backgroundColor = "#ffffff"
+
+[theme.dark]
+backgroundColor = "#0e1117"
