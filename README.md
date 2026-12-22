@@ -2,7 +2,8 @@
 
 A conversational movie recommender built on the MovieLens dataset using Retrieval-Augmented Generation (RAG), ChromaDB, an agentic LangGraph workflow, input/output guardrails, and a Streamlit chat UI.
 
-> Originally developed as a group project for the *Object-Oriented Analysis and Design (OAD)* course at TU Graz (WS 2026).
+> > Originally developed as a group project for the *Object-Oriented Analysis and Design (OAD)* course at TU Graz (WS 2026) together with Xavier Herzog, Aleksandar Čelić, and Stefan Stojšin.
+
 
 ## Features
 
